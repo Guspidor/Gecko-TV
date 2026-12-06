@@ -10,7 +10,7 @@ interface driven by the remote. Peer-to-peer (Torrentio) is Windows-only.
 2. Copy it to a USB drive, or use `adb install`.
 3. Open it with a file manager on the TV and accept the installation.
 
-Gecko TV appears in the Leanback launcher with its banner. Android TV 5.0+;
+Gecko TV appears in the Leanback launcher with its banner. Android 6.0+ (API 23);
 a WebView with HLS/DASH support is required (very old boxes may need an
 update).
 
