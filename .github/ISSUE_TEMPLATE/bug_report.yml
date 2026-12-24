@@ -1,0 +1,63 @@
+name: Bug report
+description: Report something that does not work as expected.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve the app. Please fill in this form as clearly as you can.
+        Do not attach private data, account tokens or passwords.
+  - type: input
+    id: app-version
+    attributes:
+      label: App and version
+      description: Which app is affected, and which version do you use?
+      placeholder: "Example: Gecko for Windows 1.0.3"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Windows
+        - Android phone
+        - Android TV
+        - Other (please specify below)
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the problem. Add what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the steps that show the problem.
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. See ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs-screenshots
+    attributes:
+      label: Screenshots or logs
+      description: Drag and drop screenshots, or paste error messages and logs here.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I have the latest version installed.
+          required: false
+        - label: I searched existing issues and did not find the same problem.
+          required: true
